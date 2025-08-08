@@ -1,0 +1,14 @@
+# Ignorer les dépendances
+node_modules/
+
+# Ignorer les fichiers compilés
+dist/
+
+# Ignorer les fichiers d'environnement
+.env
+
+# Logs
+*.log
+
+# Autres fichiers temporaires
+.DS_Store
